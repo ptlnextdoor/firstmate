@@ -1,0 +1,13 @@
+== A2: fm-job on PATH, clean
+fm-lint.sh: ShellCheck 0.11.0 (pinned 0.11.0)
+fm-lint.sh: full ShellCheck extended analysis enabled
+exit=0
+== C2: FM_JOB empty, clean (bounded default)
+fm-lint.sh: ShellCheck 0.11.0 (pinned 0.11.0)
+fm-lint.sh: full ShellCheck extended analysis enabled
+exit=0
+== G: FM_JOB empty, 1s deadline on real shellcheck can't be forced; require-bounds probe
+fm-lint.sh: ShellCheck 0.11.0 (pinned 0.11.0)
+fm-lint.sh: full ShellCheck extended analysis enabled
+fm-lint.sh: FM_LINT_ROOT_SECONDS must be a positive integer, got 0.
+exit=2
